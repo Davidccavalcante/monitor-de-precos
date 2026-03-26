@@ -1,0 +1,9 @@
+{
+  "name": "price-monitor",
+  "version": "1.0.0",
+  "description": "Monitor de preços Amazon e Kabum com alertas no Telegram",
+  "main": "index.js",
+  "scripts": {
+    "start": "node scraper.js"
+  }
+}
